@@ -21,14 +21,20 @@ console.log(isValidUsername('abc'));
 console.log(isValidUsername('xindasvininto_2025'));
 
 
-const name = 'Godo';
-const lastName = 'Fredo';
 
 function getFullName(name, lastName) {
-    return (name +  ' ' + lastName)
+    return name +  ' ' + lastName
 };
 
 console.log(getFullName('Godo', 'Fredo'))
+
+function greet(name, language){
+    if (language === 'es') {
+        return `Hello ${name}`
+    } 
+};
+console.log (getFullName('Godofredo', 'Pérez'))
+console.log (greet('Godofredo', 'Pérez'))
 
 
 const batteryLevel = 80
